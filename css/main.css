@@ -8,7 +8,7 @@
 }
 body {
   background-color: #ebcdfe;
-  background-color: #ded4e4;
+  /* background-color: #ded4e4; */
   min-height: 100vh;
   display: flex;
   justify-content: center;
@@ -18,7 +18,7 @@ body {
 .calculator {
   background-color: #ffffff;
   width: 100%;
-  max-width: 380px;
+  max-width: 350px;
   padding: 25px;
   border-radius: 30px;
   box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
